@@ -1,0 +1,406 @@
+<html>
+	<head>
+		<title> Projeto MusicStore </title>
+		<meta charset="utf-8">
+		<link href="css/bootstrap.css" rel="stylesheet">
+		<style>
+			.img1 {
+			width: 18.3rem;
+			heigth: 18.3rem;
+			background: url("imagens/output/gibson1.jpg") no-repeat;
+			display: inline-block;
+			align: center;
+			}
+			
+			.img1:hover {
+			background: url("imagens/output/gibson2.jpg") no-repeat;
+			align: center;
+			}
+			
+			.img2 {
+			width: 18.3rem;
+			heigth: 18.3rem;
+			background: url("imagens/output/fender1.jpg") no-repeat;
+			display: inline-block;
+			align: center;
+			}
+			
+			.img2:hover {
+			background: url("imagens/output/fender2.png") no-repeat;
+			align: center;
+			}
+			
+			.img3 {
+			width: 18.3rem;
+			heigth: 18.3rem;
+			background: url("imagens/output/ibanez1.jpg") no-repeat;
+			display: inline-block;
+			align: center;
+			}
+			
+			.img3:hover {
+			background: url("imagens/output/ibanez2.png") no-repeat;
+			align: center;
+			}
+			
+			.img4 {
+			width: 18.3rem;
+			heigth: 18.3rem;
+			background: url("imagens/output/baixo1.jpg") no-repeat;
+			display: inline-block;
+			align: center;
+			}
+			
+			.img4:hover {
+			background: url("imagens/output/baixo2.jpg") no-repeat;
+			align: center;
+			}
+			
+			.img5 {
+			width: 18.3rem;
+			heigth: 18.3rem;
+			background: url("imagens/output/baixoFender1.jpg") no-repeat;
+			display: inline-block;
+			align: center;
+			}
+			
+			.img5:hover {
+			background: url("imagens/output/baixoFender2.jpg") no-repeat;
+			align: center;
+			}
+			
+			.img6 {
+			width: 18.3rem;
+			heigth: 18.3rem;
+			background: url("imagens/output/baixoYamaha1.jpg") no-repeat;
+			display: inline-block;
+			align: center;
+			}
+			
+			.img6:hover {
+			background: url("imagens/output/baixoYamaha2.jpg") no-repeat;
+			align: center;
+			}
+			
+			div{
+			border-radius: 15px;
+			}
+			
+			img{
+			border-radius: 15px;
+			}
+			
+			
+			
+		</style>
+	</head>
+		<body background="imagens/fundoMusicStore.png">
+		
+			
+		
+			<div class="container">
+			<!--Barra de navegação-->
+				<nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#"><img src="imagens/logoMusicStore.png" width="60%"0></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled"><h1><font color="white">BEM VINDO!</font></h1></a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#"></a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            A Loja
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#prod">Produtos</a></li>
+            <li><a class="dropdown-item" href="#hist">Nossa Hitória</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#cont">Contato</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!--Fim da barra de navegação-->
+<br>
+<!--Icones e botôes-->
+<div class="container text-center">
+  <div class="row">
+    <div class="col-2">
+      <img src="imagens/output/gaita.png">
+    </div>
+    <div class="col-2">
+      <img src="imagens/output/pandeiro.png">
+    </div>
+	<div class="col-2">
+      <img src="imagens/output/baixo.png">
+    </div>
+	<div class="col-2">
+      <img src="imagens/output/bateria.png">
+    </div>
+	<div class="col-2">
+      <img src="imagens/output/teclado.png">
+    </div>
+	<div class="col-2">
+      <img src="imagens/output/violao.png">
+    </div>
+  </div>
+  <br>
+  <div class="row">
+    <div class="col-2">
+      <button type="button" class="btn btn-dark btn-lg">GAITAS</button>
+    </div>
+    <div class="col-2">
+      <button type="button" class="btn btn-dark btn-lg">PANDEIROS</button>
+    </div>
+	<div class="col-2">
+      <button type="button" class="btn btn-dark btn-lg"><a href="#baixo" style="text-decoration:none; color:white">BAIXOS</a></button>
+    </div>
+	<div class="col-2">
+      <button type="button" class="btn btn-dark btn-lg">BATERIAS</button>
+    </div>
+	<div class="col-2">
+      <button type="button" class="btn btn-dark btn-lg">TECLADOS</button>
+    </div>
+	<div class="col-2">
+      <button type="button" class="btn btn-dark btn-lg"><a href="#prod" style="text-decoration:none; color:white">GUITARRAS<a/></button>
+    </div>
+  </div>
+</div>
+<!--Fim dos icones e botôes-->	
+
+<hr size="10" color="gray">
+<!--Carrocel de fotos-->
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="imagens/gaita.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="imagens/pandeiro.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="imagens/baixo.jpg" class="d-block w-100" alt="...">
+    </div>
+	<div class="carousel-item">
+      <img src="imagens/bateria.jpg" class="d-block w-100" alt="...">
+    </div>
+	<div class="carousel-item">
+      <img src="imagens/teclado.jpg" class="d-block w-100" alt="...">
+    </div>
+	<div class="carousel-item">
+      <img src="imagens/violao.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!--Carrocel de fotos-->
+<hr size="10" color="gray">
+<div class="container text-center"><a name="prod"></a>
+  <div class="row">
+    <div class="col-3">
+      <div class="p-3 mb-2 bg-black text-white"><h2>GUITARRAS</h2></div><br><br>
+    </div>
+  </div>
+</div> 
+<!--cards-->
+<center>
+<div class="row">
+    <div class="col-4">
+      <div class="card" style="width: 18.5rem;">
+  <img class="img1" src="imagens/output/null.png" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">GIBSON/EPIPHONE</h5>
+    <p class="card-text">Guitarras como o timbre típico dos clássicos Rock'n roll.</p>
+    <a href="#" class="btn btn-primary">Ver Mais</a>
+  </div>
+</div>
+    </div>
+    <div class="col-4">
+      <div class="card" style="width: 18.5rem;">
+  <img class="img2" src="imagens/output/null.png" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">FENDER</h5>
+    <p class="card-text">Guitarras com timbres versáteis dos Rocks progressivos.</p>
+    <a href="#" class="btn btn-primary">Ver Mais</a>
+  </div>
+</div>
+    </div>
+	<div class="col-4">
+      <div class="card" style="width: 18.5rem;">
+  <img class="img3" src="imagens/output/null.png" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">IBANEZ</h5>
+    <p class="card-text">Guitarras com ampla versatilidades e ponte floyd Rose.</p>
+    <a href="#" class="btn btn-primary">Ver Mais</a>
+  </div>
+</div>
+    </div>
+  </div>
+  </center>
+<hr size="10" color="gray">
+<div class="container text-center"><a name="baixo"></a>
+  <div class="row">
+    <div class="col-3">
+      <div class="p-3 mb-2 bg-black text-white"><h2>CONTRA-BAIXOS</h2></div><br><br>
+    </div>
+  </div>
+</div> 
+<center>
+<div class="row">
+    <div class="col-4">
+      <div class="card" style="width: 18.5rem;">
+  <img class="img4" src="imagens/output/null.png" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Comprar</a>
+  </div>
+</div>
+    </div>
+    <div class="col-4">
+      <div class="card" style="width: 18.5rem;">
+  <img class="img5" src="imagens/output/null.png" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Comprar</a>
+  </div>
+</div>
+    </div>
+	<div class="col-4">
+      <div class="card" style="width: 18.5rem;">
+  <img class="img6" src="imagens/output/null.png" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Comprar</a>
+  </div>
+</div>
+    </div>
+  </div>
+  </center>
+ <hr size="10" color="gray">
+<div class="container text-center"><a name="hist"></a>
+  <div class="row">
+    <div class="col-3">
+      <div class="p-3 mb-2 bg-black text-white"><h2>NOSSA HISTÓRIA</h2></div><br><br>
+    </div>
+  </div>
+</div> 
+  <div class="p-3 mb-2 bg-black text-white"><h4><p>No início dos anos 1960 – quando o mundo da música vivia uma efervescente agitação e transformação – nada parecia mais apropriado do que abrir uma loja de instrumentos musicais. Afinal, era época de bossa nova com João Gilberto e Tom Jobim, do tradicionalismo ganhando força com Teixeirinha e da chegada de fenômenos como os Beatles e Roberto Carlos, entre outros. Ou seja, a inspiração para as pessoas desejarem aprender a arte de tocar um violão, um teclado ou uma guitarra, por exemplo, vinha de muitos lados.</p>
+  <p>E foi neste cenário que, no dia 9 de abril de 1962, o casal Albano (conhecido carinhosamente como Wanzete) e Alice Brusius inaugurou em Novo Hamburgo um empreendimento do tamanho dessa ebulição musical, o Palácio da Música, que em 2022 está completando 60 anos de atuação. E desde a primeira sede, na Rua Borges de Medeiros, até o endereço atual, na Cinco de Abril, próximo ao Bourbon Shopping, a loja consolidou o status de ponto de referência para moradores da região quando o assunto é música.</p>
+  <p>Ariane Brusius, filha dos fundadores, conta que a criação da loja começou de uma forma curiosa: uma carona dada por um amigo de Wanzete. “O senhor Arno Bohn tinha comprado uma loja de instrumentos, mas o negócio não deu certo. Então, durante a carona, ele perguntou ao meu pai se conhecia alguém que se interessasse em adquirir o estabelecimento. O pai falou que não sabia de ninguém, mas, como na época desejava se desfazer de sua caminhonete, fez o negócio ali mesmo, trocando o veículo pela loja de seu Arno”, relata Ariane, que hoje administra o Palácio juntamente com seus irmãos Ariete, Albano e Adonis.</p>
+  <p>Ela diz ainda que a loja foi um presente de seu pai para a esposa, Alice: “A minha mãe era apaixonada por música e achava que um instrumento poderia transformar a vida das pessoas”.
+No início, enquanto Alice trabalhava no estabelecimento, Wanzete dava aula de educação física, mas ao longo dos anos ele e os filhos foram se integrando ao negócio. Ariane destaca que a relação entre a loja e o público sempre foi muito próxima. “Nossos clientes têm muita confiança no nosso trabalho porque procuramos facilitar ao máximo a compra e damos todo o suporte necessário”, explica.</p>
+<center><p><b>MAIS QUE UMA LOJA DE INTSTRUMENTOS</b></p></center>
+<p>O Palácio não se limita à venda de produtos e reparos. Há toda uma estrutura criada dentro da própria loja para a realização de apresentações, palestras e workshops, voltados à formação de músicos. “Há uma relação próxima com movimentos culturais da região”, destaca Ariane.</p></h4></div>
+
+<hr size="10" color="gray">
+<div class="container text-center"><a name="cont"></a>
+  <div class="row">
+    <div class="col-3">
+      <div class="p-3 mb-2 bg-black text-white"><h2>CONTATO</h2></div><br><br>
+    </div>
+  </div>
+</div> 
+<div class="row">
+<hr size="10" color="gray">
+<div class="container text-center">
+    <div class="col-12">
+      <div class="p-3 mb-2 bg-black text-white"><h3>Telefone: 14 3625-9545<br>Email: music@store.com.br<br>Facebook: MusicStore Jahu<br>Estamos aqui!<br><a href="https://goo.gl/maps/gSMpKpcyzYGkzxEV9?coh=178571&entry=tt" target="_blank"><img src="imagens/map.jpg" width="50%"></a></h3></div><br><br>
+    </div>
+  </div>
+ </div>
+  
+  <!--form-->
+<hr size="10" color="gray">
+<div class="container text-center">
+  <div class="row">
+    <div class="col-3">
+      <div class="p-3 mb-2 bg-black text-white"><h2>SEJA NOSSO MEMBRO</h2></div><br><br>
+    </div>
+  </div>
+</div> 
+
+<div class="p-3 mb-2 bg-black text-white">
+<form class="row g-3" action="https://api.sheetmonkey.io/form/dQccDTfkZZoBgACedAUxNj" method="post">
+  <div class="col-md-4">
+    <label for="validationDefault01" class="form-label">Primeiro nome</label>
+    <input type="text" class="form-control" id="validationDefault01" placeholder="Primeiro nome" name="primeiroNome" required>
+  </div>
+  <div class="col-md-4">
+    <label for="validationDefault02" class="form-label">Último nome</label>
+    <input type="text" class="form-control" id="validationDefault02" placeholder="Último nome" name="ultimoNome" required>
+  </div>
+  <div class="col-md-4">
+    <label for="validationDefaultUsername" class="form-label">Email</label>
+    <div class="input-group">
+      <span class="input-group-text" id="inputGroupPrepend2">@</span>
+      <input type="text" class="form-control" id="validationDefaultUsername" aria-describedby="inputGroupPrepend2" name="email" required>
+    </div>
+  </div>
+  <div class="row">
+  <div class="col-md-6">
+    <label for="validationDefault03" class="form-label">Cidade</label>
+    <input type="text" class="form-control" id="validationDefault03" name="cidade" required>
+  </div>
+  <div class="col-md-6">
+  <label for="validationDefaultMsg" class="form-label">Mensagem</label>
+  <textarea class="form-control" cols="100" rows="2"name="mensagem" ></textarea>
+  </div>
+  </div>
+
+    <div class="col-12">
+    <div class="form-check">	
+      <input class="form-check-input" type="checkbox" value="" id="invalidCheck2" name="termos" required>
+      <label class="form-check-label" for="invalidCheck2">
+        Aceito os termos de privacidade.
+      </label>
+    </div>
+  </div>
+  <div class="col-12">
+    <button class="btn btn-primary" type="submit">Enviar</button>
+  </div>
+</form>
+</div>
+  
+
+
+
+			</div>
+			<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>
+		</body>
+</html>
